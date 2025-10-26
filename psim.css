@@ -1,0 +1,85 @@
+/* psim.css - override ringan */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+header {
+    background: #0056a3;
+    padding: 20px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav {
+    background: #001122;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color: #f7d516f4;
+}
+
+.container {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+    display: none;
+}
+
+.active {
+    display: block;
+}
+
+h2 {
+    color: #003366;
+}
+
+footer {
+    background: #003366;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+input,
+select,
+textarea,
+button {
+    margin-top: 5px;
+    padding: 8px;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #0056a3;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #003f7f;
+}
+
+.logo {
+    display: block;
+    margin: auto;
+    width: 120px;
+}
